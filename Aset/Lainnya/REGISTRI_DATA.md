@@ -19,11 +19,10 @@ Prinsip pengelolaan data:
 | Cakupan komoditas | 10 komoditas strategis, 21 varian |
 | Cakupan waktu | Hari kerja, 2017 sampai 25 November 2026 |
 | Cara akses | Unduh Excel dari situs PIHPS, satu berkas per provinsi per tahun (batas rentang unduhan 1 tahun) |
-| Berkas | Data/Mentah/harga_pangan_lampung dan Data/Mentah/harga_pangan_jakarta |
+| Berkas | Data/Mentah/harga_pangan_lampung dan Data/Mentah/harga_pangan_jakarta (masing-masing 10 berkas, pola nama: tabel_harga_pangan_wilayah_tahun.xlsx) |
 | Format | Excel, format lebar (varian pada baris, tanggal pada kolom), angka berformat koma sebagai pemisah ribuan, tanda "-" untuk kosong |
-| Tanggal akses | 29 November 2026 |
 | Catatan kualitas | Data 2017 hanya terisi rutin sejak pertengahan tahun. Perlakuan hari libur belum seragam antartahun. Diperiksa pada Notebook 2 dan 3 |
-| Status verifikasi | Menunggu audit Notebook 2 |
+| Status verifikasi | Audit Notebook 2 selesai: 20 berkas terbaca, 21 varian konsisten, periode 2018 sampai 2026 tanpa hari sebagian, 58 lompatan harga lebih dari 30 persen ditelusuri, dan perlakuan hari libur tidak seragam antartahun (ditangani pada Notebook 3). Satuan pelaporan setiap komoditas masih perlu dikonfirmasi dari halaman sumber |
 
 ## Sumber 2: NASA POWER (cuaca)
 
@@ -36,10 +35,11 @@ Prinsip pengelolaan data:
 | Cakupan waktu | 1 Januari 2017 sampai 20 November 2026 (3.611 hari) |
 | Cara akses | Permintaan API titik harian, format JSON |
 | Alamat permintaan | https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR,T2M&community=AG&longitude=105.26&latitude=-5.43&start=20170101&end=20261120&format=JSON |
-| Berkas | Data/Mentah/NASA_POWER/data_iklim.json |
-| Tanggal akses | 29 November 2026 |
+| Berkas | Data/Mentah/NASA_POWER/data_iklim_terbaru.json (1 Januari 2017 sampai 25 November 2026, sumber iklim utama), data_iklim_klimatologi_1991_2020.json (acuan anomali), dan data_iklim.json (awal, sampai 20 November 2026, diarsipkan setelah rekonsiliasi) |
+| Alamat permintaan berkas pembaruan | https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR,T2M&community=AG&longitude=105.26&latitude=-5.43&start=20170101&end=20261125&format=JSON |
+| Alamat permintaan berkas klimatologi | https://power.larc.nasa.gov/api/temporal/daily/point?parameters=PRECTOTCORR,T2M&community=AG&longitude=105.26&latitude=-5.43&start=19910101&end=20201231&format=JSON |
 | Catatan kualitas | Berasal dari reanalisis (bukan stasiun pengamatan). Satu titik belum tentu mewakili sentra produksi |
-| Status verifikasi | Pemeriksaan awal: tidak ada tanggal hilang dan tidak ada nilai isian. Audit penuh pada Notebook 2 |
+| Status verifikasi | Audit Notebook 2 selesai: ketiga berkas memiliki koordinat sama, tanpa tanggal hilang atau duplikat, dan tanpa nilai isian. Berkas pembaruan identik dengan berkas awal pada 3.611 hari yang beririsan |
 
 ## Sumber 3: RONI (indeks ENSO)
 
@@ -51,9 +51,8 @@ Prinsip pengelolaan data:
 | Cakupan waktu | 1950 sampai ASO 2026 |
 | Cara akses | Unduh berkas teks |
 | Berkas | Data/Mentah/NOAA_ENSO/RONI.ascii.txt |
-| Tanggal akses | 29 November 2026 |
 | Catatan | Nilai musiman dipetakan ke bulan tengah musim. Nilai terbaru berakhir di ASO 2026, sehingga bulan setelahnya dipakai melalui jeda waktu |
-| Status verifikasi | Menunggu audit Notebook 2 |
+| Status verifikasi | Audit Notebook 2 selesai: 921 baris (DJF 1950 sampai ASO 2026), tanpa duplikat dan tanpa nilai kosong. Tahun 2026 baru memuat 9 musim |
 
 ## Sumber rujukan konteks (bukan data analisis)
 
