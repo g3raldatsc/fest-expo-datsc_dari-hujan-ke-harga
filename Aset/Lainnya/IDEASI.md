@@ -102,7 +102,7 @@ Kelly : "Aku cek datanya satu-satu, kali ini sampai ke tahap unduh beneran:"
 cek: https://www.bi.go.id/hargapangan
 cek: https://power.larc.nasa.gov
 
-Kelly : "Hasil uji unduh: data harga Lampung 2017 cuma 129 dari 260 hari kerja yang terisi penuh, tapi 2018 ke atas lengkap. Sampel yang sudah aku audit: 2022 terisi 246 dari 260 hari, dan 2026 terisi 235 dari 235 hari sampai 25 November."
+Kelly : "Hasil uji unduh nunjukin data harga Lampung 2017 cuma 129 dari 260 hari kerja yang terisi penuh, tapi 2018 ke atas lengkap. Sampel yang sudah aku audit: 2022 terisi 246 dari 260 hari, dan 2026 terisi 235 dari 235 hari sampai 25 November."
 
 Rossi : "Nyambung nggak sama cuaca?"
 
