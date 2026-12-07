@@ -1,0 +1,16 @@
+﻿no,tahap,tindakan,jumlah,satuan,alasan
+1,Pembatasan periode,Data 2017 dikeluarkan dari periode pemodelan,10920,baris,Kelengkapan 2017 sekitar separuh; hanya dipakai untuk audit
+2,Pembersihan nama,Spasi di akhir nama varian dibuang,1,nama varian,Mencegah kegagalan pencocokan nama
+3,Hari libur,Hari libur kalender dan tanggal koreksi dikosongkan,172,hari per wilayah,Perlakuan seragam antartahun (sejak 2023 sebagian hari libur terisi salinan)
+4,Hari libur,Sel harga terisi yang dikosongkan oleh aturan hari libur,3843,sel (kedua wilayah),Nilai pada hari libur tidak dapat dibedakan dari salinan
+5,Nilai janggal,Nilai tingkat A dengan simpangan di atas 50% dan tanpa konfirmasi wilayah lain diubah menjadi kosong,2,sel,Kesalahan pencatatan yang jelas
+6,Nilai janggal,Penanda galat dipertahankan (tingkat A dan B),11,sel,Dapat dikeluarkan pada uji sensitivitas
+7,Hari stagnan,"Hari identik penuh bukan hari libur ditandai, Jakarta",108,hari,Belum dapat dibedakan dari harga yang memang tidak berubah
+8,Hari stagnan,"Hari identik penuh bukan hari libur ditandai, Lampung",0,hari,Lampung tidak memiliki hari stagnan
+9,Agregasi mingguan,"Minggu dengan kurang dari 3 hari valid dikosongkan (Lampung, Jakarta, per varian)","13, 14",minggu,Mencegah rata-rata dari satu atau dua hari
+10,Pengisian,"Pengisian linear maksimal 2 minggu (Lampung, Jakarta, per varian)","13, 14",minggu,Fitur berjeda tetap terhitung; target memakai harga teramati saja
+11,Minggu parsial,Minggu terakhir (2026-11-23) dikeluarkan dari target,1,minggu,Hanya memuat tiga hari kerja
+12,Jeda ketersediaan,Fitur cuaca digeser,3,hari,Latensi data iklim 2 sampai 3 hari
+13,Jeda ketersediaan,Fitur RONI memakai tanggal tersedia (hari ke-n bulan berikutnya),10,hari ke-n,Jadwal pembaruan CPC tanggal 5 dengan margin
+14,Fitur kalender,Nama peristiwa dicocokkan dari awal teks; Idul Fitri 13 Mei 2021 bernama gabungan dengan Kenaikan Yesus Kristus,1,peristiwa,Pencocokan nama persis menimbulkan celah jarak 101 minggu pada 2020-2022; ditemukan lewat pemeriksaan rentang kamus
+15,Dataset,Dataset terpadu mingguan,"2.325 baris, 51 kolom",-,Disimpan pada Data/Bersih

@@ -3,7 +3,7 @@ PIHPS,wilayah,Provinsi asal data harga,teks,-,"Jakarta, Lampung",0.0
 PIHPS,komoditas,Kelompok komoditas pangan strategis,teks,-,10 kelompok,0.0
 PIHPS,varian,Varian atau kualitas komoditas,teks,-,21 varian,0.0
 PIHPS,tgl,Tanggal pencatatan harga (hari kerja),tanggal,-,2017-01-02 sampai 2026-11-25,0.0
-PIHPS,harga,Harga eceran pasar tradisional,angka,Rupiah per satuan pelaporan PIHPS,9.550 sampai 158.550 (2018 dst),3.6
+PIHPS,harga,Harga eceran pasar tradisional,angka,"Rupiah per kilogram (berdasarkan tangkapan layar halaman harga, belum dikonfirmasi pada dokumentasi PIHPS)",9.550 sampai 158.550 (2018 dst),3.6
 NASA POWER,tgl,Tanggal pengamatan harian,tanggal,-,2017-01-01 sampai 2026-11-25,0.0
 NASA POWER,PRECTOTCORR,Curah hujan harian terkoreksi,angka,milimeter per hari,"0,00 sampai 88,05",0.0
 NASA POWER,T2M,Suhu udara pada ketinggian 2 meter,angka,derajat Celsius,"24,15 sampai 29,40",0.0

@@ -1,0 +1,52 @@
+﻿kolom,kelompok,deskripsi,tipe,satuan,cakupan,kosong_pct
+awal_minggu,identitas,Tanggal Senin awal minggu,tanggal,-,2018-01-01 sampai 2026-11-23,0.0
+varian,identitas,Varian komoditas,teks,-,5 nilai unik,0.0
+tgl_acuan,identitas,Tanggal Jumat acuan minggu (maksimum 25 November 2026) untuk fitur cuaca dan RONI,tanggal,-,2018-01-05 sampai 2026-11-25,0.0
+tahun,identitas,Tahun tanggal acuan,bilangan bulat,-,2018 sampai 2026,0.0
+harga_lampung,harga,Rata-rata harga mingguan Lampung dari hari valid (kosong bila kurang dari 3 hari valid),angka,Rupiah per kilogram,"11.050,00 sampai 114.650,00",2.8
+harga_jakarta,harga,Rata-rata harga mingguan Jakarta dari hari valid (kosong bila kurang dari 3 hari valid),angka,Rupiah per kilogram,"12.800,00 sampai 134.340,00",3.0
+harga_lampung_isi,harga,Harga mingguan Lampung setelah pengisian linear maksimal 2 minggu,angka,Rupiah per kilogram,"11.050,00 sampai 114.650,00",0.0
+harga_jakarta_isi,harga,Harga mingguan Jakarta setelah pengisian linear maksimal 2 minggu,angka,Rupiah per kilogram,"12.800,00 sampai 134.340,00",0.0
+terisi_lampung,kualitas,Penanda minggu Lampung yang harganya terisi linear,boolean,-,benar pada 65 dari 2325 baris,0.0
+terisi_jakarta,kualitas,Penanda minggu Jakarta yang harganya terisi linear,boolean,-,benar pada 70 dari 2325 baris,0.0
+stagnan_jakarta,kualitas,"Jumlah hari stagnan Jakarta (seluruh varian sama dengan hari sebelumnya, bukan hari libur) dalam minggu",bilangan bulat,hari,0 sampai 3,0.0
+ret_lampung_1,fitur_harga,Perubahan logaritma harga Lampung 1 minggu terakhir,angka,log,"-0,43 sampai 0,47",0.2
+ret_lampung_4,fitur_harga,Perubahan logaritma harga Lampung 4 minggu terakhir,angka,log,"-0,86 sampai 1,07",0.9
+ret_lampung_8,fitur_harga,Perubahan logaritma harga Lampung 8 minggu terakhir,angka,log,"-1,10 sampai 1,28",1.7
+vol_lampung_8,fitur_harga,Simpangan baku perubahan logaritma mingguan harga Lampung selama 8 minggu,angka,log,"0,00 sampai 0,27",1.7
+posisi_lampung_52,fitur_harga,Logaritma harga Lampung dikurangi median bergulir 52 minggu,angka,log,"-1,10 sampai 1,44",8.4
+selisih_log_wilayah,fitur_harga,Logaritma harga Lampung dikurangi logaritma harga Jakarta,angka,log,"-0,99 sampai 0,11",0.0
+ret_jakarta_1,fitur_harga,Perubahan logaritma harga Jakarta 1 minggu terakhir,angka,log,"-0,39 sampai 0,48",0.2
+ret_jakarta_4,fitur_harga,Perubahan logaritma harga Jakarta 4 minggu terakhir,angka,log,"-0,92 sampai 1,04",0.9
+target_1,target,Perubahan logaritma harga Lampung teramati 1 minggu ke depan,angka,log,"-0,43 sampai 0,47",5.8
+target_2,target,Perubahan logaritma harga Lampung teramati 2 minggu ke depan,angka,log,"-0,75 sampai 0,77",6.2
+target_4,target,Perubahan logaritma harga Lampung teramati 4 minggu ke depan,angka,log,"-0,86 sampai 1,07",6.7
+minggu_ke_idulfitri,kalender,Jarak dalam minggu ke Idul Fitri berikutnya,angka,minggu,"0,00 sampai 50,43",0.0
+minggu_sejak_idulfitri,kalender,Jarak dalam minggu sejak Idul Fitri terakhir,angka,minggu,"0,14 sampai 50,71",0.0
+minggu_ke_iduladha,kalender,Jarak dalam minggu ke Idul Adha berikutnya,angka,minggu,"0,00 sampai 50,43",0.0
+minggu_sejak_iduladha,kalender,Jarak dalam minggu sejak Idul Adha terakhir,angka,minggu,"0,14 sampai 50,71",0.0
+minggu_ke_natal,kalender,Jarak dalam minggu ke Natal berikutnya,angka,minggu,"0,00 sampai 52,00",0.0
+minggu_sejak_natal,kalender,Jarak dalam minggu sejak Natal terakhir,angka,minggu,"0,14 sampai 52,29",0.0
+minggu_ke_tahun_baru,kalender,Jarak dalam minggu ke Tahun Baru Masehi berikutnya,angka,minggu,"0,00 sampai 52,00",0.0
+minggu_sejak_tahun_baru,kalender,Jarak dalam minggu sejak Tahun Baru Masehi terakhir,angka,minggu,"0,14 sampai 52,29",0.0
+n_libur_minggu,kalender,Jumlah hari libur kerja pada minggu (Senin sampai Jumat),bilangan bulat,hari,0 sampai 5,0.0
+hujan_kum_7,cuaca,Hujan kumulatif 7 hari yang berakhir 3 hari sebelum tanggal acuan,angka,milimeter,"0,00 sampai 248,99",0.0
+hujan_kum_14,cuaca,Hujan kumulatif 14 hari yang berakhir 3 hari sebelum tanggal acuan,angka,milimeter,"0,00 sampai 412,48",0.0
+hujan_kum_28,cuaca,Hujan kumulatif 28 hari yang berakhir 3 hari sebelum tanggal acuan,angka,milimeter,"0,53 sampai 534,86",0.0
+hujan_kum_56,cuaca,Hujan kumulatif 56 hari yang berakhir 3 hari sebelum tanggal acuan,angka,milimeter,"5,29 sampai 977,85",0.0
+hujan_kum_84,cuaca,Hujan kumulatif 84 hari yang berakhir 3 hari sebelum tanggal acuan,angka,milimeter,"16,94 sampai 1.217,59",0.0
+rasio_normal_7,cuaca,Rasio hujan kumulatif 7 hari terhadap klimatologi harian 1991-2020,angka,rasio,"0,00 sampai 10,93",0.0
+rasio_normal_14,cuaca,Rasio hujan kumulatif 14 hari terhadap klimatologi harian 1991-2020,angka,rasio,"0,00 sampai 6,28",0.0
+rasio_normal_28,cuaca,Rasio hujan kumulatif 28 hari terhadap klimatologi harian 1991-2020,angka,rasio,"0,01 sampai 3,98",0.0
+rasio_normal_56,cuaca,Rasio hujan kumulatif 56 hari terhadap klimatologi harian 1991-2020,angka,rasio,"0,05 sampai 3,00",0.0
+rasio_normal_84,cuaca,Rasio hujan kumulatif 84 hari terhadap klimatologi harian 1991-2020,angka,rasio,"0,09 sampai 2,97",0.0
+kering_beruntun,cuaca,Hari berturut-turut dengan hujan kurang dari 1 mm sampai 3 hari sebelum tanggal acuan,bilangan bulat,hari,0 sampai 72,0.0
+hari_hujan_28,cuaca,Jumlah hari hujan (1 mm atau lebih) dalam 28 hari,bilangan bulat,hari,0 sampai 28,0.0
+anomali_suhu_28,cuaca,Anomali rata-rata suhu 28 hari terhadap klimatologi harian 1991-2020,angka,derajat Celsius,"-1,17 sampai 2,01",0.0
+persentil_1991_28,cuaca,Persentil hujan kumulatif 28 hari terhadap distribusi 1991-2020,angka,0 sampai 1,"0,02 sampai 1,00",0.0
+persentil_1991_84,cuaca,Persentil hujan kumulatif 84 hari terhadap distribusi 1991-2020,angka,0 sampai 1,"0,03 sampai 1,00",0.0
+persentil_2017_28,cuaca,Persentil hujan kumulatif 28 hari terhadap distribusi 2017-2025 (leave-one-year-out),angka,0 sampai 1,"0,00 sampai 1,00",0.0
+persentil_2017_84,cuaca,Persentil hujan kumulatif 84 hari terhadap distribusi 2017-2025 (leave-one-year-out),angka,0 sampai 1,"0,00 sampai 1,00",0.0
+roni_terakhir,enso,Nilai RONI musim terbaru yang sudah tersedia pada tanggal acuan,angka,derajat Celsius,"-1,46 sampai 1,97",0.0
+roni_perubahan,enso,Perubahan RONI musim terbaru terhadap musim sebelumnya,angka,derajat Celsius,"-0,38 sampai 0,53",0.0
+roni_hangat_berturut,enso,"Jumlah musim berturut-turut dengan RONI 0,5 atau lebih sampai musim terbaru",bilangan bulat,musim,0 sampai 8,0.0
